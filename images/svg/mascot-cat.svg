@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Cute kitten mascot">
+  <defs>
+    <linearGradient id="catBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFD27A"/>
+      <stop offset="100%" stop-color="#E8A53E"/>
+    </linearGradient>
+  </defs>
+  <!-- tail -->
+  <path d="M40 130 Q15 110 30 80 Q40 100 50 120" fill="url(#catBody)" stroke="#9E6B1A" stroke-width="2" stroke-linejoin="round"/>
+  <!-- body -->
+  <ellipse cx="105" cy="145" rx="48" ry="40" fill="url(#catBody)"/>
+  <ellipse cx="110" cy="155" rx="28" ry="22" fill="#FFF0CC"/>
+  <!-- legs -->
+  <ellipse cx="82" cy="180" rx="9" ry="7" fill="url(#catBody)"/>
+  <ellipse cx="128" cy="180" rx="9" ry="7" fill="url(#catBody)"/>
+  <!-- head -->
+  <g class="mascot-head">
+    <path d="M65 65 L78 30 L92 60 Z" fill="url(#catBody)"/>
+    <path d="M135 65 L122 30 L108 60 Z" fill="url(#catBody)"/>
+    <path d="M68 62 L78 36 L88 60 Z" fill="#F7C0E0"/>
+    <path d="M132 62 L122 36 L112 60 Z" fill="#F7C0E0"/>
+    <ellipse cx="100" cy="80" rx="42" ry="38" fill="url(#catBody)"/>
+    <!-- eyes -->
+    <ellipse cx="85" cy="78" rx="6" ry="7" fill="#1A1A1A"/>
+    <ellipse cx="115" cy="78" rx="6" ry="7" fill="#1A1A1A"/>
+    <ellipse cx="85" cy="80" rx="2" ry="3" fill="#7BAE5F"/>
+    <ellipse cx="115" cy="80" rx="2" ry="3" fill="#7BAE5F"/>
+    <circle cx="86" cy="75" r="1.5" fill="#FFFFFF"/>
+    <circle cx="116" cy="75" r="1.5" fill="#FFFFFF"/>
+    <!-- nose -->
+    <path d="M95 92 L100 96 L105 92 Z" fill="#E66A8A"/>
+    <!-- mouth -->
+    <path d="M100 96 Q93 103 88 100 M100 96 Q107 103 112 100" stroke="#5A3A20" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+    <!-- whiskers -->
+    <line x1="70" y1="92" x2="50" y2="90" stroke="#5A3A20" stroke-width="1"/>
+    <line x1="70" y1="95" x2="50" y2="98" stroke="#5A3A20" stroke-width="1"/>
+    <line x1="130" y1="92" x2="150" y2="90" stroke="#5A3A20" stroke-width="1"/>
+    <line x1="130" y1="95" x2="150" y2="98" stroke="#5A3A20" stroke-width="1"/>
+    <!-- cheeks -->
+    <circle cx="78" cy="92" r="3" fill="#F7C0E0" opacity="0.7"/>
+    <circle cx="122" cy="92" r="3" fill="#F7C0E0" opacity="0.7"/>
+  </g>
+</svg>

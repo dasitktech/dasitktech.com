@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /private/
+
+Sitemap: https://dasitktech.com/sitemap.xml
+Host: https://dasitktech.com

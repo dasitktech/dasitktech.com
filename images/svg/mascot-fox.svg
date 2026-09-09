@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Friendly fox mascot">
+  <defs>
+    <linearGradient id="foxBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F39324"/>
+      <stop offset="100%" stop-color="#C76A12"/>
+    </linearGradient>
+    <linearGradient id="foxBelly" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFAF0"/>
+      <stop offset="100%" stop-color="#FFE9CC"/>
+    </linearGradient>
+  </defs>
+  <!-- tail -->
+  <g class="mascot-tail">
+    <ellipse cx="48" cy="140" rx="28" ry="14" fill="url(#foxBody)" transform="rotate(-25 48 140)"/>
+    <ellipse cx="40" cy="138" rx="14" ry="8" fill="#FFFFFF" transform="rotate(-25 40 138)"/>
+  </g>
+  <!-- body -->
+  <ellipse cx="110" cy="135" rx="55" ry="48" fill="url(#foxBody)"/>
+  <ellipse cx="115" cy="148" rx="35" ry="28" fill="url(#foxBelly)"/>
+  <!-- legs -->
+  <ellipse cx="80" cy="180" rx="10" ry="8" fill="url(#foxBody)"/>
+  <ellipse cx="135" cy="180" rx="10" ry="8" fill="url(#foxBody)"/>
+  <!-- head -->
+  <g class="mascot-head">
+    <path d="M60 75 L72 35 L92 60 Z" fill="url(#foxBody)"/>
+    <path d="M140 75 L128 35 L108 60 Z" fill="url(#foxBody)"/>
+    <path d="M64 73 L74 42 L86 62 Z" fill="#3A1A06"/>
+    <path d="M136 73 L126 42 L114 62 Z" fill="#3A1A06"/>
+    <ellipse cx="100" cy="80" rx="40" ry="35" fill="url(#foxBody)"/>
+    <path d="M70 95 Q100 130 130 95 Q120 115 100 118 Q80 115 70 95 Z" fill="url(#foxBelly)"/>
+    <!-- eyes -->
+    <ellipse cx="86" cy="78" rx="5" ry="6" fill="#0A0E1A"/>
+    <ellipse cx="114" cy="78" rx="5" ry="6" fill="#0A0E1A"/>
+    <circle cx="87.5" cy="76" r="1.5" fill="#FFFFFF"/>
+    <circle cx="115.5" cy="76" r="1.5" fill="#FFFFFF"/>
+    <!-- nose -->
+    <ellipse cx="100" cy="93" rx="3" ry="2.2" fill="#0A0E1A"/>
+    <!-- mouth -->
+    <path d="M100 96 Q94 102 90 100 M100 96 Q106 102 110 100" stroke="#0A0E1A" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+    <!-- cheeks -->
+    <circle cx="78" cy="92" r="4" fill="#F7B7A3" opacity="0.7"/>
+    <circle cx="122" cy="92" r="4" fill="#F7B7A3" opacity="0.7"/>
+  </g>
+</svg>

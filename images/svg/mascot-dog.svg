@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Puppy mascot">
+  <defs>
+    <linearGradient id="dogBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D4A574"/>
+      <stop offset="100%" stop-color="#9E7842"/>
+    </linearGradient>
+  </defs>
+  <!-- ears -->
+  <g class="mascot-ears">
+    <ellipse cx="60" cy="60" rx="18" ry="30" fill="#6E4F25" transform="rotate(-20 60 60)"/>
+    <ellipse cx="140" cy="60" rx="18" ry="30" fill="#6E4F25" transform="rotate(20 140 60)"/>
+  </g>
+  <!-- head -->
+  <ellipse cx="100" cy="90" rx="50" ry="45" fill="url(#dogBody)"/>
+  <!-- snout -->
+  <ellipse cx="100" cy="110" rx="22" ry="18" fill="#E8C49A"/>
+  <!-- eyes -->
+  <circle cx="82" cy="85" r="6" fill="#1A1A1A"/>
+  <circle cx="118" cy="85" r="6" fill="#1A1A1A"/>
+  <circle cx="84" cy="83" r="2" fill="#FFFFFF"/>
+  <circle cx="120" cy="83" r="2" fill="#FFFFFF"/>
+  <!-- nose -->
+  <ellipse cx="100" cy="102" rx="5" ry="4" fill="#0A0E1A"/>
+  <path d="M100 106 L100 112" stroke="#0A0E1A" stroke-width="1.5"/>
+  <!-- mouth -->
+  <path d="M100 112 Q92 118 86 116 M100 112 Q108 118 114 116" stroke="#0A0E1A" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <!-- tongue -->
+  <path d="M97 116 Q100 124 103 116 Z" fill="#F08A95"/>
+  <!-- body -->
+  <ellipse cx="100" cy="160" rx="48" ry="32" fill="url(#dogBody)"/>
+  <ellipse cx="100" cy="170" rx="32" ry="18" fill="#E8C49A"/>
+  <!-- legs -->
+  <rect x="72" y="178" width="14" height="18" rx="6" fill="url(#dogBody)"/>
+  <rect x="114" y="178" width="14" height="18" rx="6" fill="url(#dogBody)"/>
+  <!-- tail -->
+  <path d="M148 145 Q175 130 170 155" stroke="url(#dogBody)" stroke-width="10" fill="none" stroke-linecap="round"/>
+</svg>

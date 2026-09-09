@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 56" role="img" aria-label="Dasitaike Electronics Technology">
+  <defs>
+    <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D4AF37"/>
+      <stop offset="50%" stop-color="#F4D77A"/>
+      <stop offset="100%" stop-color="#B8860B"/>
+    </linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0A0E1A"/>
+      <stop offset="100%" stop-color="#1A1F33"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="52" height="52" rx="12" fill="url(#bg)" stroke="url(#lg)" stroke-width="1.5"/>
+  <path d="M14 16 L28 16 L28 22 L20 22 L20 26 L26 26 L26 32 L20 32 L20 40 L14 40 Z" fill="url(#lg)"/>
+  <path d="M30 14 L42 14 L42 20 L34 20 L34 24 L40 24 L40 30 L34 30 L34 42 L30 42 Z" fill="url(#lg)" opacity="0.55"/>
+  <text x="64" y="26" font-family="'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="700" fill="#0A0E1A" letter-spacing="0.5">DASITAIKE</text>
+  <text x="64" y="44" font-family="'Segoe UI', system-ui, sans-serif" font-size="9" font-weight="500" fill="#6B6F7A" letter-spacing="2.2">ELECTRONICS · TECHNOLOGY</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Bunny mascot">
+  <defs>
+    <linearGradient id="bunnyBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F4F0E8"/>
+      <stop offset="100%" stop-color="#D6CDB8"/>
+    </linearGradient>
+  </defs>
+  <!-- ears -->
+  <g class="mascot-ears">
+    <ellipse cx="80" cy="35" rx="10" ry="32" fill="url(#bunnyBody)"/>
+    <ellipse cx="120" cy="35" rx="10" ry="32" fill="url(#bunnyBody)"/>
+    <ellipse cx="80" cy="38" rx="5" ry="22" fill="#F7B7A3"/>
+    <ellipse cx="120" cy="38" rx="5" ry="22" fill="#F7B7A3"/>
+  </g>
+  <!-- head -->
+  <ellipse cx="100" cy="100" rx="45" ry="42" fill="url(#bunnyBody)"/>
+  <!-- eyes -->
+  <ellipse cx="84" cy="98" rx="5" ry="6" fill="#0A0E1A"/>
+  <ellipse cx="116" cy="98" rx="5" ry="6" fill="#0A0E1A"/>
+  <circle cx="85.5" cy="96" r="1.5" fill="#FFFFFF"/>
+  <circle cx="117.5" cy="96" r="1.5" fill="#FFFFFF"/>
+  <!-- nose -->
+  <path d="M95 112 L100 116 L105 112 L102 118 L98 118 Z" fill="#F7B7A3"/>
+  <!-- mouth -->
+  <path d="M100 118 Q95 124 92 122 M100 118 Q105 124 108 122" stroke="#5A3A20" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+  <!-- cheeks -->
+  <circle cx="75" cy="110" r="4" fill="#F7B7A3" opacity="0.7"/>
+  <circle cx="125" cy="110" r="4" fill="#F7B7A3" opacity="0.7"/>
+  <!-- body -->
+  <ellipse cx="100" cy="160" rx="40" ry="30" fill="url(#bunnyBody)"/>
+  <!-- paws -->
+  <ellipse cx="80" cy="180" rx="10" ry="6" fill="url(#bunnyBody)"/>
+  <ellipse cx="120" cy="180" rx="10" ry="6" fill="url(#bunnyBody)"/>
+  <!-- carrot -->
+  <path d="M150 130 L170 175 L160 178 L140 132 Z" fill="#FF9F2A"/>
+  <path d="M150 130 L155 125 L158 132 Z" fill="#7BAE5F"/>
+  <path d="M154 128 L160 122 L162 130 Z" fill="#7BAE5F"/>
+</svg>

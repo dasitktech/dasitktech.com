@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Wise owl mascot">
+  <defs>
+    <linearGradient id="owlBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7B5BAA"/>
+      <stop offset="100%" stop-color="#4A2E6E"/>
+    </linearGradient>
+  </defs>
+  <!-- body -->
+  <ellipse cx="100" cy="125" rx="55" ry="60" fill="url(#owlBody)"/>
+  <!-- head -->
+  <circle cx="100" cy="75" r="50" fill="url(#owlBody)"/>
+  <!-- ear tufts -->
+  <path d="M60 40 L70 25 L78 45 Z" fill="#4A2E6E"/>
+  <path d="M140 40 L130 25 L122 45 Z" fill="#4A2E6E"/>
+  <!-- eye discs -->
+  <circle cx="80" cy="72" r="18" fill="#FFFFFF"/>
+  <circle cx="120" cy="72" r="18" fill="#FFFFFF"/>
+  <circle cx="80" cy="72" r="9" fill="#0A0E1A"/>
+  <circle cx="120" cy="72" r="9" fill="#0A0E1A"/>
+  <circle cx="83" cy="69" r="3" fill="#FFFFFF"/>
+  <circle cx="123" cy="69" r="3" fill="#FFFFFF"/>
+  <!-- beak -->
+  <path d="M92 90 L100 105 L108 90 Z" fill="#FF9F2A"/>
+  <!-- chest pattern -->
+  <ellipse cx="100" cy="140" rx="35" ry="30" fill="#E8DAB0"/>
+  <path d="M85 130 L80 140 L88 145 Z" fill="#9E7842" opacity="0.4"/>
+  <path d="M115 130 L120 140 L112 145 Z" fill="#9E7842" opacity="0.4"/>
+  <path d="M100 155 L94 165 L106 165 Z" fill="#9E7842" opacity="0.4"/>
+  <!-- wings -->
+  <path d="M45 130 Q35 100 50 80 L55 100 Z" fill="#4A2E6E"/>
+  <path d="M155 130 Q165 100 150 80 L145 100 Z" fill="#4A2E6E"/>
+  <!-- feet -->
+  <path d="M85 180 L82 188 M85 180 L88 188 M85 180 L85 190" stroke="#FF9F2A" stroke-width="2" stroke-linecap="round"/>
+  <path d="M115 180 L112 188 M115 180 L118 188 M115 180 L115 190" stroke="#FF9F2A" stroke-width="2" stroke-linecap="round"/>
+</svg>
