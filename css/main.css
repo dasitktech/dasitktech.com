@@ -419,7 +419,7 @@ hr { border: none; border-top: 1px solid var(--c-line); margin: var(--sp-7) 0; }
 .footer-col a:hover { color: var(--c-gold-2); }
 .footer-col p, .footer-col address { color: var(--c-text-dim); font-size: 14px; font-style: normal; line-height: 1.7; }
 .footer-col .row { gap: var(--sp-2); margin-top: var(--sp-2); }
-.footer-col .row svg { width: 18px; height: 18px; color: var(--c-gold-2); flex-shrink: 0; }
+.footer-col .row svg, .footer-col .row img { width: 18px; height: 18px; color: var(--c-gold-2); flex-shrink: 0; }
 
 .footer-bottom {
   display: flex;
